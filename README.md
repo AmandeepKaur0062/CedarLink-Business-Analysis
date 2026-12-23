@@ -26,3 +26,6 @@ An independent, simulated business analysis case study focused on improving IT s
 
 ## Tools and Skills
 Microsoft Excel | Business Analysis | Process Improvement | Requirements Analysis | KPI Reporting | Risk Management | UAT Planning
+
+## Project Disclaimer
+CedarLink Services is a fictional organization. This portfolio case study uses simulated data and proposed business improvements. It does not represent an actual company or implementation.
